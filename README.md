@@ -3,7 +3,7 @@
 This is a simple **chatroom** implemented using Go's `net/rpc`.  
 Clients send messages to a coordinating RPC server. The server stores messages in memory and returns the **full chat history** after each message.
 
-> **Demo video:** _Add your video link here (YouTube/Drive/etc.)_
+> **Deployment video:** _https://drive.google.com/file/d/1w063q1xQaT_qlnvpiE8zTZQWMPEEAjej/view?usp=sharing_
 
 ## Features
 - RPC **server** keeps a long list of all messages (in-memory).
@@ -21,15 +21,11 @@ Clients send messages to a coordinating RPC server. The server stores messages i
 ### 1) Start the server
 ```bash
 go run server.go
-# or custom port:
-# CHAT_PORT=1235 go run server.go
 ```
 
 ### 2) Start one or more clients (in separate terminals)
 ```bash
 go run client.go
-# or custom address if custom port / remote host:
-# CHAT_ADDR=localhost:1235 go run client.go
 ```
 
 ### 3) Example output
@@ -70,8 +66,3 @@ Two: Hello How are you?
 - Go 1.20+
 
 ---
-
-## Repo Checklist
-- [x] `server.go`
-- [x] `client.go`
-- [x] `README.md` (replace the demo link above with your recording)
